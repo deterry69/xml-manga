@@ -8,6 +8,7 @@
         <protagonista>Tanjiro Kamado</protagonista>
         <villano>Mutsan Kibutsuji</villano>
         <relevante>Es uno de los mangas más vendidos de la historia recientemente.</relevante>
+        <precio moneda="EUR">10,50€</precio>
     </obra>
     <obra>
         <titulo>Shingeki no Kyojin</titulo>
@@ -17,5 +18,6 @@
         <protagonista>Eren Yeager</protagonista>
         <villano>A tu elección</villano>
         <relevante>Destaca por sus giros de guion y trama política compleja.</relevante>
+        <precio moneda="EUR">12,75€</precio>
     </obra>
 </mangas>
