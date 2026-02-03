@@ -2,22 +2,24 @@
 <mangas>
     <obra>
         <titulo>Kimetsu no Yaiba</titulo>
+        <publicacion>2016-02-15</publicacion>
         <genero>Acción / Sobrenatural</genero>
         <nro_tomos>23</nro_tomos>
         <autor>Koyoharu Gotouge</autor>
         <protagonista>Tanjiro Kamado</protagonista>
         <villano>Mutsan Kibutsuji</villano>
         <relevante>Es uno de los mangas más vendidos de la historia recientemente.</relevante>
-        <precio moneda="EUR">10,50€</precio>
+        <precio moneda="EUR">10.50€</precio>
     </obra>
     <obra>
         <titulo>Shingeki no Kyojin</titulo>
+        <publicacion>2009-09-09</publicacion>
         <genero>Fantasía Oscura / Misterio</genero>
         <nro_tomos>34</nro_tomos>
         <autor>Hajime Isayama</autor>
         <protagonista>Eren Yeager</protagonista>
         <villano>A tu elección</villano>
         <relevante>Destaca por sus giros de guion y trama política compleja.</relevante>
-        <precio moneda="EUR">12,75€</precio>
+        <precio moneda="EUR">12.75€</precio>
     </obra>
 </mangas>
